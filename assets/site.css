@@ -96,9 +96,9 @@ ul.clean li{position:relative;padding-left:22px;margin-bottom:11px}
 ul.clean li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1.5px;background:var(--accent)}
 
 /* figure */
-figure.shot{margin:26px 0 8px;border-radius:12px;overflow:hidden;border:1px solid #111827;background:#0b1220}
-figure.shot img{width:100%}
-figure.shot figcaption{font-size:12.5px;color:var(--muted);padding:12px 2px 0;background:none}
+figure.shot{margin:26px 0 8px;max-width:720px}
+figure.shot img{width:100%;border-radius:12px;border:1px solid #111827;background:#0b1220}
+figure.shot figcaption{font-size:12.5px;color:var(--muted);padding:10px 2px 0}
 
 /* passes */
 .passes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 22px;max-width:760px}
@@ -113,7 +113,7 @@ figure.shot figcaption{font-size:12.5px;color:var(--muted);padding:12px 2px 0;ba
 .tools a:hover{border-color:var(--border-2);background:#fcfcfd}
 .tools .tn{font-weight:650;color:var(--ink);font-size:15.5px}
 .tools .td{grid-column:1;font-size:13.5px;color:var(--muted);line-height:1.45}
-.tools .go{grid-column:2;grid-row:1 / span 2;align-self:center;color:var(--border-2);font-size:15px}
+.tools .go{grid-column:2;grid-row:1 / span 2;align-self:center;color:#b6bcc8;font-size:15px}
 .tools a:hover .go{color:var(--accent)}
 
 /* guides strip */
