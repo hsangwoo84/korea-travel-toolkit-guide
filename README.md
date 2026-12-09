@@ -53,3 +53,15 @@ sitemap.xml · robots.txt · .nojekyll
 No build step and no dependencies: the pages are plain HTML and CSS. Numbers are
 maintained by hand; the source of every figure is linked on the corresponding
 K-TripKit tool page.
+
+## Field notes (updated 9 December 2026)
+
+Each language page now links this week's K-TripKit field notes — the numbers behind the queues:
+
+- Last trains after a concert: Jamsil, KSPO DOME, Gocheok — `/blog/jamsil-indoor-stadium-concert-guide-2026/`, `/blog/kspo-dome-gocheok-last-train-after-concert-2026/`
+- Gimpo Airport to Seoul: three lines, three fares — `/blog/gimpo-airport-to-seoul-arrival-guide-2026/`
+- Olive Young instant refund vs the airport — `/blog/olive-young-tax-refund-instant-vs-airport-2026/`
+- Myeongdong vs Hongdae: where to stay — `/blog/myeongdong-vs-hongdae-where-to-stay-2026/`
+- Climate Card break-even — `/blog/climate-card-1-3-7-day-breakeven-2026/`
+
+All links carry `utm_source=github_guide`.
